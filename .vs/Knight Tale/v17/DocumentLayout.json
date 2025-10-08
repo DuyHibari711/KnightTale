@@ -1,0 +1,918 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Knight Tale\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\system\\savecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\savecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|d:\\knight tale\\assets\\scripts\\system\\itemdraghandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\itemdraghandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\enemy\\healthenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\healthenemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\enemy\\flyingenemis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\flyingenemis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\enemy\\boss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\boss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\enemy\\enemypatrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemypatrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\enemy\\skillboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\skillboss.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\system\\gameovercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\gameovercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\system\\hotbarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\hotbarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\player\\skillaoe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\skillaoe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\player\\objectpooler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\objectpooler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\player\\skillbuff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\skillbuff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\player\\skillsumon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\skillsumon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\player\\skillbullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\skillbullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\system\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\enemy\\enemyprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemyprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\enemy\\rangedenemis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\rangedenemis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\player\\health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\system\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\system\\bagcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\bagcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\system\\menucontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\menucontroler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\system\\savedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\savedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\enemy\\bulletpointfollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\bulletpointfollow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\enemy\\bulletholder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\bulletholder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\system\\bagsavedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\bagsavedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\system\\itemdictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\itemdictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\map\\checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\map\\checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\system\\slot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\slot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\system\\tabcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\system\\tabcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\npc\\npc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\npc\\npc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\player\\exp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\exp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\enemy\\meleeenemis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\meleeenemis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\map\\backgroundcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\map\\backgroundcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\npc\\npcdialogue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\npc\\npcdialogue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\player\\playeritemcollector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\player\\playeritemcollector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|D:\\Knight Tale\\assets\\scripts\\enemy\\enemyhealthbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCDE670A-7436-EBA0-7877-1591C929B1F4}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\enemy\\enemyhealthbar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\TheEndController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\TheEndController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\Boss2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Boss2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\HotbarSkillController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\HotbarSkillController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\SkillUIController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SkillUIController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\SkillController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SkillController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\Boss3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Boss3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\SkillBoss4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SkillBoss4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\MainMenuController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\MainMenuController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\Boss4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Boss4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\SkillBoss2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SkillBoss2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\SkillBoss3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SkillBoss3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\HotbarSkillSaveData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\HotbarSkillSaveData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\SkillDragHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SkillDragHandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\SkillManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SkillManager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\FinishPoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\FinishPoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\SceneController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SceneController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\BulletPlayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\BulletPlayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\SkillSlot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\SkillSlot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Knight Tale\\Assets\\PlayerStatusUI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\PlayerStatusUI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EnemyPatrol.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\EnemyPatrol.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyPatrol.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\EnemyPatrol.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyPatrol.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowEIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T16:29:37.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "HotbarSkillController.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\HotbarSkillController.cs",
+              "RelativeDocumentMoniker": "Assets\\HotbarSkillController.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\HotbarSkillController.cs",
+              "RelativeToolTip": "Assets\\HotbarSkillController.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAFEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T08:10:49.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "SkillUIController.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\SkillUIController.cs",
+              "RelativeDocumentMoniker": "Assets\\SkillUIController.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\SkillUIController.cs",
+              "RelativeToolTip": "Assets\\SkillUIController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwCEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T21:04:54.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SkillController.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\SkillController.cs",
+              "RelativeDocumentMoniker": "Assets\\SkillController.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\SkillController.cs",
+              "RelativeToolTip": "Assets\\SkillController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T08:41:11.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SkillBoss.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\SkillBoss.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\SkillBoss.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\SkillBoss.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\SkillBoss.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAqwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T18:20:16.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Boss3.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Boss3.cs",
+              "RelativeDocumentMoniker": "Assets\\Boss3.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Boss3.cs",
+              "RelativeToolTip": "Assets\\Boss3.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAA3wEIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T10:02:44.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HealthEnemy.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\HealthEnemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\HealthEnemy.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\HealthEnemy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\HealthEnemy.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAkwG8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T08:21:40.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ItemDragHandler.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\System\\ItemDragHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\ItemDragHandler.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\System\\ItemDragHandler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\ItemDragHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T19:13:35.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SaveController.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\System\\SaveController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\SaveController.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\System\\SaveController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\SaveController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T19:43:43.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Boss2.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Boss2.cs",
+              "RelativeDocumentMoniker": "Assets\\Boss2.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Boss2.cs",
+              "RelativeToolTip": "Assets\\Boss2.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAmwKMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T15:09:37.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "TheEndController.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\TheEndController.cs",
+              "RelativeDocumentMoniker": "Assets\\TheEndController.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\TheEndController.cs",
+              "RelativeToolTip": "Assets\\TheEndController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T19:55:27.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SkillBoss4.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\SkillBoss4.cs",
+              "RelativeDocumentMoniker": "Assets\\SkillBoss4.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\SkillBoss4.cs",
+              "RelativeToolTip": "Assets\\SkillBoss4.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAkwLwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T18:04:06.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "MainMenuController.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\MainMenuController.cs",
+              "RelativeDocumentMoniker": "Assets\\MainMenuController.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\MainMenuController.cs",
+              "RelativeToolTip": "Assets\\MainMenuController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T17:29:45.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Boss4.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Boss4.cs",
+              "RelativeDocumentMoniker": "Assets\\Boss4.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Boss4.cs",
+              "RelativeToolTip": "Assets\\Boss4.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAiwH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T17:30:26.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Boss.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\Boss.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\Boss.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\Boss.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\Boss.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAAALIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-12T09:22:12.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FlyingEnemis.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\FlyingEnemis.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\FlyingEnemis.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\FlyingEnemis.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\FlyingEnemis.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAiwK0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-09T09:20:46.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "SkillBoss2.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\SkillBoss2.cs",
+              "RelativeDocumentMoniker": "Assets\\SkillBoss2.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\SkillBoss2.cs",
+              "RelativeToolTip": "Assets\\SkillBoss2.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-07T15:33:34.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "SkillBoss3.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\SkillBoss3.cs",
+              "RelativeDocumentMoniker": "Assets\\SkillBoss3.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\SkillBoss3.cs",
+              "RelativeToolTip": "Assets\\SkillBoss3.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAmwBsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-08T10:03:54.134Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "HotbarSkillSaveData.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\HotbarSkillSaveData.cs",
+              "RelativeDocumentMoniker": "Assets\\HotbarSkillSaveData.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\HotbarSkillSaveData.cs",
+              "RelativeToolTip": "Assets\\HotbarSkillSaveData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T18:15:42.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GameoverController.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\System\\GameoverController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\GameoverController.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\System\\GameoverController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\GameoverController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAADUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T09:51:20.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "SkillDragHandler.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\SkillDragHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\SkillDragHandler.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\SkillDragHandler.cs",
+              "RelativeToolTip": "Assets\\SkillDragHandler.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAAwDwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T21:24:25.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HotbarController.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\System\\HotbarController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\HotbarController.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\System\\HotbarController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\HotbarController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAAwEUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T07:43:02.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SkillAOE.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Player\\SkillAOE.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\SkillAOE.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Player\\SkillAOE.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\SkillAOE.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T11:34:47.14Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ObjectPooler.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Player\\ObjectPooler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\ObjectPooler.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Player\\ObjectPooler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\ObjectPooler.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAmwDwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T18:58:42.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "SkillManager.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\SkillManager.cs",
+              "RelativeDocumentMoniker": "Assets\\SkillManager.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\SkillManager.cs",
+              "RelativeToolTip": "Assets\\SkillManager.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T19:36:18.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Player\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerController.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Player\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerController.cs",
+              "ViewState": "AgIAAMgAAAAAAAAAAAAuwNAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T09:37:41.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SkillSumon.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Player\\SkillSumon.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\SkillSumon.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Player\\SkillSumon.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\SkillSumon.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA+wCUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T17:31:08.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SkillBuff.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Player\\SkillBuff.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\SkillBuff.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Player\\SkillBuff.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\SkillBuff.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T17:42:01.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SkillBullet.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Player\\SkillBullet.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\SkillBullet.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Player\\SkillBullet.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\SkillBullet.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAowAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-31T17:30:18.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Item.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\System\\Item.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\Item.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\System\\Item.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\Item.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAwFkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T19:33:03.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EnemyProjectile.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\EnemyProjectile.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyProjectile.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\EnemyProjectile.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyProjectile.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAuwIYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T10:26:28.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RangedEnemis.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\RangedEnemis.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\RangedEnemis.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\RangedEnemis.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\RangedEnemis.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAcwH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T05:20:15.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Health.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Player\\Health.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\Health.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Player\\Health.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\Health.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwEMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T08:23:01.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "FinishPoint.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\FinishPoint.cs",
+              "RelativeDocumentMoniker": "Assets\\FinishPoint.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\FinishPoint.cs",
+              "RelativeToolTip": "Assets\\FinishPoint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T09:31:23.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "SceneController.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\SceneController.cs",
+              "RelativeDocumentMoniker": "Assets\\SceneController.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\SceneController.cs",
+              "RelativeToolTip": "Assets\\SceneController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T09:37:51.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AudioManager.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\System\\AudioManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\AudioManager.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\System\\AudioManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\AudioManager.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAD4v2gAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T20:31:14.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "BagController.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\System\\BagController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\BagController.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\System\\BagController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\BagController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAEwHMAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T20:36:56.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MenuControler.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\System\\MenuControler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\MenuControler.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\System\\MenuControler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\MenuControler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-30T11:18:33.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SaveData.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\System\\SaveData.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\SaveData.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\System\\SaveData.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\SaveData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T17:37:52.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "BulletPlayer.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\BulletPlayer.cs",
+              "RelativeDocumentMoniker": "Assets\\BulletPlayer.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\BulletPlayer.cs",
+              "RelativeToolTip": "Assets\\BulletPlayer.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T19:30:54.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ItemDictionary.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\System\\ItemDictionary.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\ItemDictionary.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\System\\ItemDictionary.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\ItemDictionary.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T18:34:55.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "BulletPointFollow.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\BulletPointFollow.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\BulletPointFollow.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\BulletPointFollow.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\BulletPointFollow.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-06T08:37:06.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BulletHolder.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\BulletHolder.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\BulletHolder.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\BulletHolder.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\BulletHolder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T11:37:32.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "BagSaveData.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\System\\BagSaveData.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\BagSaveData.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\System\\BagSaveData.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\BagSaveData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T18:28:51.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "SkillSlot.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\SkillSlot.cs",
+              "RelativeDocumentMoniker": "Assets\\SkillSlot.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\SkillSlot.cs",
+              "RelativeToolTip": "Assets\\SkillSlot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-29T08:01:05.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CheckPoint.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Map\\CheckPoint.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Map\\CheckPoint.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Map\\CheckPoint.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Map\\CheckPoint.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T16:52:49.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Slot.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\System\\Slot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\Slot.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\System\\Slot.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\Slot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T21:41:36.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "TabController.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\System\\TabController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\System\\TabController.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\System\\TabController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\System\\TabController.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAwwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T20:37:09.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Exp.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Player\\Exp.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\Exp.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Player\\Exp.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\Exp.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvx8AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T16:25:22.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MeleeEnemis.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\MeleeEnemis.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\MeleeEnemis.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\MeleeEnemis.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\MeleeEnemis.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwD0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T08:17:39.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "NPC.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\NPC\\NPC.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NPC\\NPC.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\NPC\\NPC.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NPC\\NPC.cs",
+              "ViewState": "AgIAAM4AAAAAAAAAAAAUwOgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T05:38:40.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "PlayerStatusUI.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\PlayerStatusUI.cs",
+              "RelativeDocumentMoniker": "Assets\\PlayerStatusUI.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\PlayerStatusUI.cs",
+              "RelativeToolTip": "Assets\\PlayerStatusUI.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T17:32:07.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "BackgroundController.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Map\\BackgroundController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Map\\BackgroundController.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Map\\BackgroundController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Map\\BackgroundController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-26T07:54:07.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "NPCDialogue.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\NPC\\NPCDialogue.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\NPC\\NPCDialogue.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\NPC\\NPCDialogue.cs",
+              "RelativeToolTip": "Assets\\Scripts\\NPC\\NPCDialogue.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwBMAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-25T16:20:12.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PlayerItemCollector.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Player\\PlayerItemCollector.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Player\\PlayerItemCollector.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Player\\PlayerItemCollector.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Player\\PlayerItemCollector.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA0wCIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T16:43:09.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EnemyHealthBar.cs",
+              "DocumentMoniker": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\EnemyHealthBar.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Enemy\\EnemyHealthBar.cs",
+              "ToolTip": "D:\\Knight Tale\\Assets\\Scripts\\Enemy\\EnemyHealthBar.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Enemy\\EnemyHealthBar.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T07:46:16.905Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

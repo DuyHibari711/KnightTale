@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e965d4e1f51d9104abacf76f45e66ec5, type: 3}
+  m_Name: FrogDialogue
+  m_EditorClassIdentifier: 
+  npcName: "\u1EBEch Acid"
+  npcImage: {fileID: 1780488253, guid: ff1b12501f38583419aeb780e105d940, type: 3}
+  dialogueLines:
+  - "Xin ch\xE0o con ng\u01B0\u1EDDi!"
+  - "Ch\u1EAFc h\u1EB3n ng\u01B0\u01A1i \u0111ang r\u1EA5t ng\u1EA1c nhi\xEAn nh\u1EC9,
+    b\u1EDFi v\xEC ta l\xE0 m\u1ED9t con \u1EBFch bi\u1EBFt n\xF3i."
+  - "Nh\u01B0ng \u0111\u1EEBng lo s\u1EE3, ta t\u1EDBi \u0111\xE2y kh\xF4ng ph\u1EA3i
+    \u0111\u1EC3 h\u1EA1i ng\u01B0\u01A1i m\xE0 l\xE0 \u0111\u1EC3 hu\u1EA5n luy\u1EC7n
+    ng\u01B0\u01A1i!"
+  - "Ta v\u1ED1n l\xE0 m\u1ED9t v\u1ECB th\u1EA7n ma ph\xE1p nguy\xEAn t\u1ED1 c\u1EE7a
+    th\u1EBF gi\u1EDBi n\xE0y"
+  - "Nh\u01B0ng t\u1EEB sau khi lo\xE0i ng\u01B0\u1EDDi tr\u1EDF l\xEAn m\u1EE5c
+    ru\u1ED7ng,"
+  - "Ta c\xF9ng c\xE1c v\u1ECB th\u1EA7n kh\xE1c \u0111\xE3 quy\u1EBFt \u0111\u1ECBnh
+    \u0111\u1EC3 lo\xE0i ng\u01B0\u1EDDi b\u1ECDn ng\u01B0\u01A1i t\u1EF1 sinh t\u1EF1
+    di\u1EC7t."
+  - "Nh\u01B0ng m\xE0 qu\u1EA3 th\u1EADt, ch\xFAng ta ko th\u1EF1c s\u1EF1 \u0111\xE0nh
+    l\xF2ng l\xE0m v\u1EADy."
+  - "Gi\u1EDD \u0111\xE2y, trong th\u1EBF gi\u1EDBi n\xE0y ta th\u1EA5y c\xF3 1 tia
+    s\xE1ng duy nh\u1EA5t cho lo\xE0i ng\u01B0\u1EDDi,"
+  - "V\xE0 \u0111\xF3 ch\xEDnh l\xE0 ng\u01B0\u01A1i - m\u1ED9t k\u1EBB c\xF3 s\u1EF1
+    \u0111au th\u01B0\u01A1ng, m\u1EA5t m\xE1t \u0111\u1EE7 l\u1EDBn \u0111\u1EC3
+    c\u0103m h\u1EADn qu\u1EF7 v\u01B0\u01A1ng!"
+  - "V\u1EADy n\xEAn ta quy\u1EBFt \u0111\u1ECBnh xu\u1EA5t hi\u1EC7n v\xE0 \u0111\u1EB7t
+    ra c\xE1c th\u1EED th\xE1ch cho c\u1EADu,"
+  - "N\xF3 s\u1EBD gi\xFAp c\u1EADu r\xE8n luy\u1EC7n v\xE0 tr\u01B0\u1EDFng th\xE0nh
+    h\u01A1n."
+  - "V\u1EADy n\xEAn h\xE3y c\u1EADu c\u1ED1 ho\xE0n th\xE0nh c\xE1c th\u1EED th\xE1ch
+    c\u1EE7a ta tr\u01B0\u1EDBc ti\xEAn,"
+  - "N\u1EBFu c\u1EADu l\xE0m \u0111\u1EE7 t\u1ED1t th\xEC s\u1EBD nh\u1EADn \u0111\u01B0\u1EE3c
+    ph\u1EA7n th\u01B0\u1EDFng t\u1EEB ta."
+  - "V\xE0 \u0111\u1EB7c bi\u1EC7t l\xE0, c\xE1c v\u1ECB th\u1EA7n kh\xE1c c\u0169ng
+    \u0111ang d\xF5i theo c\u1EADu,"
+  - "N\u1EBFu c\u1EADu \u0111\u1EA1t \u0111\u1EE7 ti\xEAu ch\xED c\u1EE7a h\u1ECD
+    th\xEC c\u1EADu c\u0169ng s\u1EBD \u0111\u01B0\u1EE3c h\u1ECD tr\u1EE3 gi\xFAp
+    gi\u1ED1ng nh\u01B0 ta!"
+  - "Gi\u1EDD th\xEC h\xE3y xem x\xE9t nhi\u1EC7m v\u1EE5 c\u1EE7a ta \u0111i t\xEAn
+    nh\xF3c!"
+  - "Gi\u1ECFi l\u1EAFm, h\xE3y d\u0169ng c\u1EA3m r\xE8n luy\u1EC7n b\u1EA3n th\xE2n
+    nh\u01B0 v\u1EADy!"
+  - "C\u1EE9 nh\u01B0 n\xE0y ng\u01B0\u01A1i s\u1EBD kh\xF4ng kh\xE1 l\xEAn \u0111\u01B0\u1EE3c
+    \u0111\xE2u!"
+  - "H\xE3y ti\u1EBFp t\u1EE5c th\u1EF1c hi\u1EC7n nhi\u1EC7m v\u1EE5 c\u1EE7a ta
+    \u0111i!"
+  - "T\u1ED1t l\u1EAFm, ng\u01B0\u01A1i \u0111\xE3 ho\xE0n th\xE0nh nhi\u1EC7m v\u1EE5
+    \u0111\u1EA7u ti\xEAn xu\u1EA5t s\u1EAFc!"
+  - "Gi\u1EDD h\xE3y ti\u1EBFn l\xEAn v\xE0 tr\u1EA3 th\xF9 l\u0169 qu\u1EF7 \u0111i!"
+  autoProgressLines: 000000000000000000000000000000000000000000
+  endDialogueLines: 000000000000000000000000000000000101010001
+  autoProgessDelay: 1.5
+  typingSpeed: 0.01
+  voiceSound: {fileID: 8300000, guid: 4c88c3542c24d194f9960e5815897a4d, type: 3}
+  voicePitch: 1
+  choices:
+  - dialogueIndex: 15
+    choices:
+    - "Ch\u1EA5p nh\u1EADn"
+    - "T\u1EEB ch\u1ED1i"
+    nextDialogueIndexes: 1000000011000000
+    givesQuest: 0100
+  questInProgressIndex: 18
+  questCompletedIndex: 19
+  quest: {fileID: 11400000, guid: 08d8a959a6447de4caad3cd82f15f10c, type: 2}
